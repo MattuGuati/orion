@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-site-verification" content="5nf3oA1ydvSj7BjsXaztpC2e8PGQRxbVztPHOyeNeNI" />
+  <title>Orion — Asistente personal</title>
+  <meta name="description" content="Orion, tu asistente personal: gestiona tus correos y WhatsApp, controla tus hábitos, registra tus gastos y te recuerda lo importante, siempre con tu confirmación." />
+  <meta name="theme-color" content="#0a0c1b" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="aurora" aria-hidden="true"></div>
+
+  <!-- ============ LANDING ============ -->
+  <section class="view view--active" id="view-landing">
+    <header class="topbar">
+      <div class="brand"><img class="brand__logo" src="/logo.png" alt="" /> Orion</div>
+      <nav class="topbar__actions">
+        <button class="btn btn--ghost" data-goto="login">Entrar</button>
+        <button class="btn btn--primary" data-goto="register">Crear cuenta</button>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <div class="hero__copy">
+        <div class="hero__badge"><span class="ping"></span> Asistente personal de acción</div>
+        <h1 class="hero__title">No solo te dice qué&nbsp;hacer.<br><span class="grad">Lo hace por vos.</span></h1>
+        <p class="hero__sub">
+          Orion entiende quién sos hoy y quién querés ser, y te acompaña con acciones reales:
+          responde tus mails y WhatsApps, registra tus gastos, trackea tus hábitos y te avisa lo que se viene.
+        </p>
+        <div class="hero__cta">
+          <button class="btn btn--primary btn--lg" data-goto="register">Empezar gratis →</button>
+          <button class="btn btn--ghost btn--lg" data-goto="login">Ya tengo cuenta</button>
+        </div>
+        <div class="trust">
+          <div class="trust__item"><b>2&nbsp;min</b><span>de onboarding</span></div>
+          <div class="trust__sep"></div>
+          <div class="trust__item"><b>Telegram</b><span>+ WhatsApp + mail</span></div>
+          <div class="trust__sep"></div>
+          <div class="trust__item"><b>Con tu OK</b><span>para lo que sale al mundo</span></div>
+        </div>
+      </div>
+
+      <!-- mockup de producto: chat de Orion -->
+      <div class="hero__mock" aria-hidden="true">
+        <div class="mock-glow"></div>
+        <div class="mock-phone">
+          <div class="mock-head">
+            <div class="avatar avatar--sm"><img src="/logo.png" alt="Orion" /></div>
+            <div><div class="mock-name">Orion</div><div class="mock-status">en línea</div></div>
+          </div>
+          <div class="mock-body">
+            <div class="mock-msg mock-msg--bot">Hoy no entrenaste y llevás 3 días 👀 ¿Vamos con 20 min hoy? Lo dejo agendado 19:00.</div>
+            <div class="mock-msg mock-msg--me">dale</div>
+            <div class="mock-msg mock-msg--bot">Hecho 💪. Ah, mañana vence una factura. ¿Te lo recuerdo a la mañana?</div>
+            <div class="mock-chip-row">
+              <span class="mock-chip">gasté 8000 en nafta</span>
+              <span class="mock-chip">¿qué tengo esta semana?</span>
+            </div>
+          </div>
+        </div>
+        <div class="mock-toast">💊 Check-in 22:00 · ¿Tomaste la medicación?</div>
+      </div>
+    </div>
+
+    <!-- propósito (requerido por la verificación de Google) -->
+    <section class="purpose" id="purpose">
+      <div class="purpose__kicker">Qué es Orion</div>
+      <h2 class="purpose__h">Orion es tu <span class="grad">asistente personal</span></h2>
+      <p class="purpose__p">Orion es una aplicación que te ayuda a organizar tu día en un solo lugar: <b>responde tus correos y mensajes de WhatsApp</b> (siempre con tu confirmación antes de enviar), <b>hace seguimiento de tus hábitos</b> con avisos proactivos, <b>registra tus gastos</b> y <b>te recuerda</b> parciales, pagos y turnos. Podés usarlo por completo desde la web, o sumar Telegram y WhatsApp cuando quieras.</p>
+      <p class="purpose__p">Si elegís conectar tu cuenta de Google, Orion te ayuda a <b>gestionar tu Gmail</b>: te avisa de los correos que necesitan respuesta y redacta borradores para que los revises y envíes con un toque. <b>Nunca lee ni envía nada sin tu autorización</b>, y tus datos de Google se usan solo para brindarte estas funciones. Más detalles en nuestra <a href="/privacidad">Política de Privacidad</a>.</p>
+    </section>
+
+    <!-- features -->
+    <div class="features">
+      <div class="feat"><div class="feat__ico">📩</div><h3>Responde tus mails</h3><p>Redacta el borrador con contexto y lo envía cuando le das el OK.</p></div>
+      <div class="feat"><div class="feat__ico">💬</div><h3>Contesta WhatsApp</h3><p>Propone la respuesta por vos; nada sale sin tu confirmación.</p></div>
+      <div class="feat feat--star"><div class="feat__ico">💪</div><h3>Trackea hábitos<span class="feat__tag">estrella</span></h3><p>Entrenamiento, medicación, adicciones — con avisos y coaching proactivo.</p></div>
+      <div class="feat"><div class="feat__ico">💸</div><h3>Controla tus gastos</h3><p>"Gasté 8000 en nafta" y listo: queda registrado y categorizado.</p></div>
+      <div class="feat"><div class="feat__ico">⏰</div><h3>Recordatorios</h3><p>Parciales, pagos y turnos — te avisa antes de que se te pase.</p></div>
+      <div class="feat feat--soon"><div class="feat__ico">🚀</div><h3>Pagos y turnos<span class="feat__tag feat__tag--soon">pronto</span></h3><p>Pagar la luz o sacar un turno, directo desde el chat.</p></div>
+    </div>
+
+    <div class="closing">
+      <h2>Menos apps. Menos fricción. <span class="grad">Más hecho.</span></h2>
+      <button class="btn btn--primary btn--lg" data-goto="register">Crear mi cuenta →</button>
+    </div>
+
+    <footer class="site-foot">
+      <a href="/privacidad">Política de Privacidad</a>
+      <span>·</span>
+      <a href="/terminos">Condiciones del Servicio</a>
+      <span>·</span>
+      <span>© 2026 Orion</span>
+    </footer>
+  </section>
+
+  <!-- ============ AUTH ============ -->
+  <section class="view" id="view-auth">
+    <div class="auth-wrap">
+      <button class="link-back" data-goto="landing">← volver</button>
+      <div class="card auth-card">
+        <div class="brand brand--center"><img class="brand__logo" src="/logo.png" alt="" /> Orion</div>
+        <p class="auth-sub">Tu asistente que ejecuta.</p>
+
+        <div class="tabs">
+          <button class="tab tab--active" id="tab-register">Crear cuenta</button>
+          <button class="tab" id="tab-login">Entrar</button>
+        </div>
+
+        <form id="form-register" class="form">
+          <label class="field"><span>Nombre</span>
+            <input name="nombre" type="text" autocomplete="name" placeholder="Cómo te llamás" required /></label>
+          <label class="field"><span>Email</span>
+            <input name="email" type="email" autocomplete="email" placeholder="vos@email.com" required /></label>
+          <label class="field"><span>Contraseña</span>
+            <input name="password" type="password" autocomplete="new-password" placeholder="Mínimo 6 caracteres" minlength="6" required /></label>
+          <button class="btn btn--primary btn--block" type="submit">Crear mi cuenta</button>
+          <p class="form__msg" id="msg-register"></p>
+        </form>
+
+        <form id="form-login" class="form hidden">
+          <label class="field"><span>Email</span>
+            <input name="email" type="email" autocomplete="email" placeholder="vos@email.com" required /></label>
+          <label class="field"><span>Contraseña</span>
+            <input name="password" type="password" autocomplete="current-password" placeholder="Tu contraseña" required /></label>
+          <button class="btn btn--primary btn--block" type="submit">Entrar</button>
+          <button type="button" class="link-forgot" id="link-forgot">¿Olvidaste tu contraseña?</button>
+          <p class="form__msg" id="msg-login"></p>
+        </form>
+
+        <form id="form-forgot" class="form hidden">
+          <p class="auth-sub" style="margin:0 0 .4rem">Ingresá tu email y te mandamos un link para crear una nueva contraseña.</p>
+          <label class="field"><span>Email</span>
+            <input name="email" type="email" autocomplete="email" placeholder="vos@email.com" required /></label>
+          <button class="btn btn--primary btn--block" type="submit">Enviarme el link</button>
+          <button type="button" class="link-forgot" id="forgot-back">← volver al login</button>
+          <p class="form__msg" id="msg-forgot"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RESET PASSWORD ============ -->
+  <section class="view" id="view-reset">
+    <div class="auth-wrap">
+      <div class="card auth-card">
+        <div class="brand brand--center"><img class="brand__logo" src="/logo.png" alt="" /> Orion</div>
+        <p class="auth-sub">Creá tu nueva contraseña</p>
+        <form id="form-reset" class="form">
+          <label class="field"><span>Nueva contraseña</span>
+            <input name="password" type="password" autocomplete="new-password" placeholder="Mínimo 6 caracteres" minlength="6" required /></label>
+          <label class="field"><span>Repetir contraseña</span>
+            <input name="password2" type="password" autocomplete="new-password" placeholder="Repetí la contraseña" minlength="6" required /></label>
+          <button class="btn btn--primary btn--block" type="submit">Guardar y entrar</button>
+          <p class="form__msg" id="msg-reset"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ONBOARDING ============ -->
+  <section class="view" id="view-onboarding">
+    <div class="ob-wrap">
+      <div class="ob-head">
+        <div class="brand"><img class="brand__logo" src="/logo.png" alt="" /> Orion</div>
+        <div class="progress"><div class="progress__bar" id="ob-progress"></div></div>
+      </div>
+      <div class="ob-stage" id="ob-stage"></div>
+    </div>
+  </section>
+
+  <!-- ============ APP (chat + dashboard) ============ -->
+  <section class="view" id="view-app">
+    <header class="appbar">
+      <div class="brand"><img class="brand__logo" src="/logo.png" alt="" /> Orion</div>
+      <div class="appbar__right">
+        <span class="hello" id="hello"></span>
+        <button class="btn btn--ghost btn--sm" id="btn-logout">Salir</button>
+      </div>
+    </header>
+
+    <div class="link-banner" id="link-banner">
+      <span>🔗 Vinculá tu Telegram para chatear también desde el celu:</span>
+      <code id="link-cmd">/start tu@email.com</code>
+      <button class="btn btn--sm btn--ghost" id="btn-copy">copiar</button>
+    </div>
+
+    <div class="app-grid">
+      <div class="card chat">
+        <div class="chat__head">
+          <div class="avatar"><img src="/logo.png" alt="Orion" /></div>
+          <div>
+            <div class="chat__name">Orion</div>
+            <div class="chat__status"><span class="dot-live"></span> en línea · el mismo cerebro que Telegram</div>
+          </div>
+        </div>
+        <div class="chat__log" id="chat-log"></div>
+        <form class="chat__form" id="chat-form">
+          <input id="chat-input" type="text" placeholder="Escribile a Orion…" autocomplete="off" />
+          <button class="btn btn--primary btn--send" type="submit" aria-label="Enviar">➤</button>
+        </form>
+      </div>
+
+      <aside class="side">
+        <div class="card side__card">
+          <h3>Tu norte</h3>
+          <div id="side-perfil" class="side__perfil"><div class="skeleton"></div></div>
+        </div>
+        <div class="card side__card">
+          <h3>Hábitos</h3>
+          <div id="side-habitos"><div class="skeleton"></div></div>
+        </div>
+        <div class="card side__card">
+          <h3>Lo que se viene</h3>
+          <div id="side-eventos"><div class="skeleton"></div></div>
+        </div>
+        <div class="card side__card">
+          <h3>Finanzas del mes</h3>
+          <div id="side-gastos"><div class="skeleton"></div></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <div class="toast" id="toast"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

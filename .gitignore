@@ -1,0 +1,17 @@
+# Secretos — NUNCA commitear
+.env
+*.env
+!.env.example
+
+# Sesiones de WhatsApp (credenciales del teléfono del usuario)
+wa-auth/
+**/wa-auth/
+
+# Dependencias
+node_modules/
+.venv-whisper/
+__pycache__/
+
+# Runtime
+*.log
+tmp/
